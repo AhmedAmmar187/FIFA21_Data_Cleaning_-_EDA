@@ -8,6 +8,7 @@
 * **Pandas**: لتنظيف وهيكلة البيانات (Data Wrangling).
 * **NumPy**: للعمليات الحسابية والتعامل مع القيم المفقودة.
 * **Matplotlib & Seaborn**: لإنشاء الرسومات البيانية والاستكشاف البصري.
+* **Jupyter Notebook**
 
 ## 🧹 خطوات تنظيف البيانات (Data Cleaning Process)
 
